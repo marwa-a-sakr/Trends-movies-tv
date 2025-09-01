@@ -1,0 +1,13 @@
+.test{
+    background-color: aqua;
+    color: red;
+}
+.cardStyle{
+    height: 150px;
+}
+.cardHidden{
+    overflow: hidden;
+}
+.cardVisible{
+    overflow: visible;
+}
